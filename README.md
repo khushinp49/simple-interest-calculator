@@ -29,3 +29,7 @@ Output = 100
 
 ## Conclusion
 This project helps users calculate simple interest easily and quickly.
+
+## Bug Fix and Revert
+
+This section documents the bug-fix and revert task.
